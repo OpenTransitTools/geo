@@ -5,7 +5,7 @@
 DDDIR=`dirname $0`
 
 BASE_DIR=${1:-"${DDDIR}/../"}
-BRANCH=${2:-"DEC_2026"}
+BRANCH=${2:-"JAN_2026"}
 DDIR_NAME=${3:-"data_dir"}
 
 NAME="geoserver_data_dir"
